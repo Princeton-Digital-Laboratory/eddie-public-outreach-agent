@@ -1,4 +1,4 @@
-# Ed · Public Outreach Agent
+# Ed · Public Outreach Agentic Assistant
 
 **Plugin identifier:** `eddie-public-outreach-agent`
 **Version:** 1.0.0

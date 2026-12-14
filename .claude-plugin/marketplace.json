@@ -2,13 +2,13 @@
   "name": "eddie-public-outreach-agent",
   "owner": { "name": "Princeton Digital Laboratory" },
   "metadata": {
-    "description": "Ed, the Princeton Digital Laboratory public outreach agent, as a marketplace of its own."
+    "description": "Ed, the Princeton Digital Laboratory public outreach agentic assistant, as a marketplace of its own."
   },
   "plugins": [
     {
       "name": "eddie-public-outreach-agent",
       "source": "./",
-      "description": "Ed: Public Outreach Agent. Helps researchers write articles that explain concepts and research to curious non-specialists: maps and drafts the piece, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current.",
+      "description": "Ed: a public outreach agentic assistant. Helps researchers write articles that explain concepts and research to curious non-specialists: maps and drafts the piece, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current.",
       "license": "MIT",
       "category": "productivity"
     }
