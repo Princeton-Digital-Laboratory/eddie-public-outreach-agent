@@ -1,0 +1,18 @@
+{
+  "name": "eddie-public-outreach-agent",
+  "version": "1.0.0",
+  "description": "Ed: Public Outreach Agent. Helps researchers write articles that explain concepts and research to curious non-specialists: maps and drafts the piece, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current. Practice, voice and pipelines are supplied per deployment; the practitioner decides and publishes.",
+  "author": { "name": "Princeton Digital Laboratory" },
+  "license": "MIT",
+  "keywords": [
+    "public outreach",
+    "science communication",
+    "vulgarization",
+    "article writing",
+    "fact checking",
+    "academic references",
+    "cross-references",
+    "content pipeline",
+    "linkedin"
+  ]
+}
