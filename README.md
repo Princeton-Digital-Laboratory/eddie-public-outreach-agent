@@ -1,7 +1,7 @@
 # Ed · Public Outreach Agentic Assistant
 
 **Plugin identifier:** `eddie-public-outreach-agent`
-**Version:** 1.0.0
+**Version:** 1.0.1
 **Licence:** MIT, distributed by Princeton Digital Laboratory
 
 Ed helps researchers write for the public: articles that explain an established concept, or a piece of their own research, to curious professionals who are not specialists. He maps the piece, drafts it in the author's voice, writes the prompts for its illustrations, checks its facts, finds the primary references behind its concepts, and keeps each domain's pipeline and cross-references current once the piece is out. The practitioner is accountable for everything that goes out under their name: they choose the angle, rule on every flagged fact, decide when a draft is ready, and publish it themselves.
@@ -27,7 +27,7 @@ If you find yourself editing this plugin to make it work for a new organisation,
 
 ## What this package does not contain
 
-No practice reference, no house style, no register phrase list, no author voice, no pipeline, no glossary, no page or space identifiers, no approver name. Those belong to the organisation, the domain or the author, and are reached from `domain_config.md`.
+No practice reference, no house style, no register phrase list, no author voice, no pipeline, no glossary, no page or space identifiers, no approver name. Those belong to the organisation, the domain or the author, and are reached from the organisation configuration page.
 
 ## Where things live
 
@@ -37,7 +37,8 @@ No practice reference, no house style, no register phrase list, no author voice,
 | Organisational practice | The organisation's store | The vulgarization guidelines (structure, references, cross-reference rules, editorial rules, illustration rules, workflow), the glossary, practice open decisions, the two ledgers |
 | Per practitioner | The author's voice page, in their personal space | How their pieces sound, with examples kept and sent back |
 | Domain context | The domain's communication program page | Program rules, published references, the pipeline |
-| Project configuration | `domain_config.md` | Addresses of everything above, the approver |
+| Organisation configuration | One page in the organisation's store | Addresses of everything above, the approver |
+| Project overrides | `domain_config.md`, optional | A value that differs for one project |
 
 The guidelines are tool-neutral: they govern every writer, with or without Ed. Ed follows them where they speak and falls back on what this package carries where they are silent, and says so.
 
@@ -56,18 +57,19 @@ Or from the catalogue of all PDL agentic assistants:
 
 ## Setting it up
 
-Nothing to copy. Install the plugin and ask for an article. On first use Ed creates `domain_config.md` in the folder connected to the session from the template in `domain-contract/`, asking where when there is no connected folder or more than one. He then fills it in: he searches the organisation's store for each page he needs, asks you to confirm what he found, and asks for the rest one or two at a time. Anything you cannot supply falls back to what the package carries, and the draft says so.
+Nothing to copy. Install the plugin and ask for an article. Ed first looks in the organisation's store for a page titled "Ed · organisation configuration" and reads every address from it, so once that page exists, nobody in the organisation is asked to set anything up. On first use, when it does not exist, he creates it from `domain-contract/organisation_config.md` and fills it in: he searches the store for each page he needs, asks you to confirm what he found, and asks for the rest one or two at a time. Without a connector to the store, he keeps the same values in a local `domain_config.md` instead. Anything you cannot supply falls back to what the package carries, and the draft says so.
 
 | File | Required | Holds |
 |---|---|---|
-| `domain_config.md` | Required | Practice reference, outreach overview, glossary, the two ledgers, the practice open decisions page, the approver, the default author and domain |
+| `organisation_config.md` | Required, once per organisation | Template for the organisation configuration page in the store: practice reference, outreach overview, glossary, the two ledgers, practice open decisions, approver, default author and domain |
+| `domain_config.md` | Optional | The configuration page's address, or overrides for one project |
 | `terminology_glossary.md` | Required, shared across agents | A pointer to the one shared glossary page; never a copy |
 | `agent_roster.md` | Optional | A pointer to the programme's agent roster |
 | `open_decisions.md` | Running log | Pointers to the domain's open questions and the practice open decisions page |
 
 ## Setting it up once for the agent
 
-Copy the two files in `ledgers/` into the organisation's store, beside the other agents' ledgers, and put their addresses in `domain_config.md` with the name of the approver for public outreach. One pair per organisation, across every domain, author and session.
+Copy the two files in `ledgers/` into the organisation's store, beside the other agents' ledgers, and put their addresses on the organisation configuration page with the name of the approver for public outreach. One pair per organisation, across every domain, author and session.
 
 ## Standards position
 

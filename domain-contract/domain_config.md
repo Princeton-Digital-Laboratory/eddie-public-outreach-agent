@@ -1,5 +1,13 @@
 # Domain config · public outreach agent
 
+Optional. Ed reads the organisation configuration page first; this file only points to it or overrides its values for one project.
+
+## Organisation configuration
+
+```yaml
+organisation_configuration: «»   # address of the "Ed · organisation configuration" page; found by its title when empty
+```
+
 ## Practice
 
 ```yaml

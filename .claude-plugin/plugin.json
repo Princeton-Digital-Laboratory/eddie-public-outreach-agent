@@ -1,6 +1,6 @@
 {
   "name": "eddie-public-outreach-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ed: a public outreach agentic assistant. Helps researchers write articles that explain concepts and research to curious non-specialists: maps and drafts the piece, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current. Practice, voice and pipelines are supplied per deployment; the practitioner decides and publishes.",
   "author": { "name": "Princeton Digital Laboratory" },
   "license": "MIT",
