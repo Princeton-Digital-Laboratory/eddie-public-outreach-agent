@@ -9,4 +9,4 @@ These two files belong to the public outreach capability's agent, not to any dom
 
 Approval moves an entry from pending to approved; denial deletes it. What Ed follows is the practice reference plus the approved entries. He never reads the pending ledger.
 
-One ledger pair spans every domain, author and session. A deviation that recurs across domains is evidence the practice is wrong, and that recurrence can only be counted in one place. Voice choices are not deviations: they belong on the author's voice page.
+One ledger pair spans every domain, author and session. A deviation that recurs across domains is evidence the practice is wrong, and that recurrence can only be counted in one place. Voice choices are not deviations: they belong on the author's voice pages, are valid as soon as the author makes them, and need no ruling.

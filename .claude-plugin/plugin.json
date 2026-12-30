@@ -1,7 +1,7 @@
 {
   "name": "eddie-public-outreach-agent",
-  "version": "1.0.1",
-  "description": "Ed: a public outreach agentic assistant. Helps researchers write articles that explain concepts and research to curious non-specialists: maps and drafts the piece, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current. Practice, voice and pipelines are supplied per deployment; the practitioner decides and publishes.",
+  "version": "1.1.0",
+  "description": "Ed: a public outreach agentic assistant. Helps with anything an author writes for readers in their own voice, including articles explaining concepts and research, and stories: maps and drafts the piece, learns the author's voice from their corrections, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current. Practice, voice and pipelines are supplied per deployment; the practitioner decides and publishes.",
   "author": { "name": "Princeton Digital Laboratory" },
   "license": "MIT",
   "keywords": [
@@ -9,6 +9,8 @@
     "science communication",
     "vulgarization",
     "article writing",
+    "storytelling",
+    "author voice",
     "fact checking",
     "academic references",
     "cross-references",

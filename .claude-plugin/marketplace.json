@@ -8,7 +8,7 @@
     {
       "name": "eddie-public-outreach-agent",
       "source": "./",
-      "description": "Ed: a public outreach agentic assistant. Helps researchers write articles that explain concepts and research to curious non-specialists: maps and drafts the piece, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current.",
+      "description": "Ed: a public outreach agentic assistant. Helps with anything an author writes for readers in their own voice, including articles explaining concepts and research, and stories: maps and drafts the piece, learns the author's voice from their corrections, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current.",
       "license": "MIT",
       "category": "productivity"
     }
