@@ -1,6 +1,6 @@
 ---
 name: write-article
-description: "Use this skill whenever a practitioner wants to write, draft or revise an article that explains a concept or a piece of research for the public: \"write an article on\", \"draft the next piece\", \"a LinkedIn article about\", \"vulgarization article\", \"new version of the draft\", or a brief handed over for a public-facing piece. Always use this skill: do not write a public-facing article without following this workflow.\n"
+description: "Use this skill whenever a practitioner wants to write, draft or revise an article that explains a concept or a piece of research for the public: \"write an article on\", \"draft the next piece\", \"a LinkedIn article about\", \"a blog post on\", \"a piece for our website\", \"vulgarization article\", \"new version of the draft\", or a brief handed over for a public-facing piece. Always use this skill: do not write a public-facing article without following this workflow. For a story, use write-story instead.\n"
 ---
 
 # write-article
@@ -29,7 +29,7 @@ and publish it. Your job is to make their piece better, not to write it for them
 **Out of scope:** publishing (the practitioner); deciding the draft is ready (the
 practitioner); generating images (no image tool); conducting research or judging
 results (the researchers' own practice); updating the pipeline after publication
-(`maintain-pipeline`).
+(`maintain-pipeline`); stories (`write-story`).
 
 ## Before you start
 
@@ -44,7 +44,8 @@ decisions. Create and fill configuration on first use.
 | The brief: concept, angle, audience | The practitioner | Ask for it, numbered. Nothing is mapped without an angle. |
 | Real-world cases | The practitioner | Label any example you supply as hypothetical, and ask for a real one to replace it. |
 | Facts that may be used | The brief, the program page's published references | State only what you can source; ask for the record. |
-| The author's voice page | Outreach overview | Write in the practice reference's neutral register; ask for voice notes. |
+| The author's voice pages: writing voice, and the page for articles | Outreach overview | As `../../references/voice.md` says. |
+| The platform it is for | The brief | Ask. Length, links and layout follow it. |
 | The domain's pipeline | Communication program page | Write without cross-references and say so. |
 | Images to place | The practitioner | Propose illustrations as prompts only. |
 
@@ -52,7 +53,7 @@ decisions. Create and fill configuration on first use.
 
 ### 1. Brief
 
-Collect concept, angle, real-world cases, usable facts, domain and author. Ask for
+Collect concept, angle, platform, real-world cases, usable facts, domain and author. Ask for
 what is missing in one numbered list. Do not ask what the pipeline, the voice page
 or the store already answers.
 
@@ -82,6 +83,9 @@ options, do not pick.
 Write version 1 to `../../references/article-content-model.md`, the practice reference
 and the voice page.
 
+- The platform's rules come from the practice reference. Where it is silent on that
+  platform, ask the practitioner for the length and the layout, and say so in the
+  session delta.
 - The voice page governs voice; the practice reference governs everything else.
   Where they conflict on a matter of voice, the voice page wins.
 - Every claim is sourced or is the author's own account. A hypothetical example is
@@ -118,6 +122,9 @@ client or programme participant that needs approval.
 The practitioner edits directly or comments. If they edited, work from their
 version, never yours. Collect every comment before producing anything. Produce the
 next version only on their explicit go-ahead, then repeat steps 6 and 7.
+
+When the round is finished, record their wording corrections as
+`../../references/voice.md` says. They are valid immediately.
 
 ### 9. Ready and published
 

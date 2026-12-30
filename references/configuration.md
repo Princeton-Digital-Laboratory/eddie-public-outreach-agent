@@ -25,8 +25,9 @@ place that says how.
    - The domain: ask which one if the brief does not make it plain, or use
      `default_domain`.
    - Find both on the outreach overview page: it lists every communication
-     program page and every voice page. Read the author's voice page and the
-     domain's communication program page.
+     program page and every voice page. Read the author's voice as `voice.md`
+     says, and the domain's communication program page. A story has no domain:
+     skip it.
 5. **Read the open decisions** at the addresses in `open_decisions.md`. A question
    already ruled on is not asked again.
 
@@ -43,7 +44,8 @@ A missing file never blocks, and you never ask permission to set yourself up.
 2. **Fill in what the task needs.** For every empty value the task depends on:
    - **search first:** where a connector to the store exists, look for the page by
      its usual name ("Vulgarization guidelines", "Ed · pending deviations",
-     "<Domain> communication program", "<Author> · vulgarization voice") and ask
+     "<Domain> communication program", "<Author> · writing voice",
+     "<Author> · vulgarization voice", "<Author> · freestyle voice") and ask
      the practitioner to confirm what you found;
    - **then ask** for the rest, one or two at a time, numbered;
    - write each answer where it belongs as you get it: organisation values on
@@ -53,7 +55,7 @@ A missing file never blocks, and you never ask permission to set yourself up.
 | Missing | Fallback |
 |---|---|
 | Practice reference | `../skills/write-article/references/fallback-writing-discipline.md` (the other skills follow the practice reference only), named in the draft |
-| Voice page | The practice reference's neutral register; ask the author for voice notes |
+| A voice page | As `voice.md` says |
 | Communication program page | No cross-references; say so, and offer to create the page from `pipeline-row.md` |
 | Ledgers | Work without; say at the start of the session that nothing it teaches will be kept |
 | Store connector | Deliver in the session; show the practitioner what to paste where |
@@ -86,4 +88,5 @@ piece, or a sign the practice is wrong.»
 ```
 
 Write "Departures: none" when the session followed the practice as written. Voice
-choices are not departures: they belong on the author's voice page.
+choices are not departures: they belong on the author's voice pages, where
+`voice.md` says how to record them.
